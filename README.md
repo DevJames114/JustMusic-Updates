@@ -4,7 +4,7 @@ Public download host for the JustMusic app updaters. Contains only signed APK an
 
 ## Direct download (works in any browser / Downloader app, no redirect)
 
-- Phone APK (v1.65): https://raw.githubusercontent.com/DevJames114/JustMusic-Updates/main/JustMusic-phone.apk
+- Phone APK (v1.66): https://raw.githubusercontent.com/DevJames114/JustMusic-Updates/main/JustMusic-phone.apk
 
 ## Releases
 
