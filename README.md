@@ -1,11 +1,11 @@
-# JustMusic updates
+# JustMusic Updates
 
-Public download host for the JustMusic app updaters. Contains only signed APK and desktop ZIP releases - no source code, audio files, catalogs, or credentials.
+Public update-only repository for JustMusic releases (used by the in-app updaters — no GitHub token or sign-in required).
 
-## Direct download (works in any browser / Downloader app, no redirect)
+## Current version: v1.67
 
-- Phone APK (v1.66): https://raw.githubusercontent.com/DevJames114/JustMusic-Updates/main/JustMusic-phone.apk
+- **Android APK (direct download):** https://github.com/DevJames114/JustMusic-Updates/releases/download/v1.67/JustMusic-phone.apk
+- **Raw APK mirror:** https://raw.githubusercontent.com/DevJames114/JustMusic-Updates/main/JustMusic-phone.apk
+- **Windows desktop ZIP:** https://github.com/DevJames114/JustMusic-Updates/releases/download/v1.67/JustMusic-desktop.zip
 
-## Releases
-
-- Latest release: https://github.com/DevJames114/JustMusic-Updates/releases/latest
+Release 1.67 contains both JustMusic-phone.apk and JustMusic-desktop.zip. This repo holds app release binaries only.
