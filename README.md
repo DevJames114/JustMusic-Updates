@@ -8,4 +8,4 @@ Public update-only repository for JustMusic releases (used by the in-app updater
 - **Raw APK mirror:** https://raw.githubusercontent.com/DevJames114/JustMusic-Updates/main/JustMusic-phone.apk
 - **Windows desktop ZIP:** https://github.com/DevJames114/JustMusic-Updates/releases/download/v1.70/JustMusic-desktop.zip
 
-Release v1.70 contains both JustMusic-phone.apk and JustMusic-desktop.zip. This repo holds app release binaries only.
+Release v1.70 contains both JustMusic-phone.apk and JustMusic-desktop.zip (desktop Supabase account sync + Settings sign-in/sign-out, phone Up Next queue). This repo holds app release binaries only.
